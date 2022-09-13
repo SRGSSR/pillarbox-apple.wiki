@@ -1,5 +1,10 @@
 This page is a collection of useful links regarding media playback in general.
 
+## Apple documentation
+
+- [Current documentation](https://developer.apple.com/documentation).
+- [Documentation archive](https://developer.apple.com/library/archive/navigation/).
+
 ## AVFoundation documentation
 
 - [Current documentation](https://developer.apple.com/av-foundation/).
